@@ -1,0 +1,4 @@
+{"event":"new_listing","fund":0.0,"inst":"EQT-USDT-SWAP","listTime":1796897700000,"oi_usd":27103.0456,"px":50.936,"ts":"2026-12-11T00:03:01Z","venue":"okx"}
+{"event":"new_listing","fund":0.0,"inst":"INTU-USDT-SWAP","listTime":1796896800000,"oi_usd":83154.36750000001,"px":276.49,"ts":"2026-12-11T00:03:01Z","venue":"okx"}
+{"event":"new_listing","fund":0.0,"inst":"MDB-USDT-SWAP","listTime":1796895000000,"oi_usd":21229.0276,"px":259.27,"ts":"2026-12-11T00:03:01Z","venue":"okx"}
+{"event":"new_listing","fund":-0.0003130029270213,"inst":"SNPS-USDT-SWAP","listTime":1796895900000,"oi_usd":23262.8,"px":440.0,"ts":"2026-12-11T00:03:01Z","venue":"okx"}
