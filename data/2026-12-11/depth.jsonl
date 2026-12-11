@@ -4,3 +4,9 @@
 {"ask":1448.43,"ask_depth_usd_1pct":8090240.0,"bid":1448.42,"bid_depth_usd_1pct":7692376.0,"covered_1pct":true,"pair":"ETH-USD","spread_bp":0.069,"ts":"2026-12-11T00:03:01Z","venue":"kraken"}
 {"ask":46882.27,"ask_depth_usd_1pct":6418073.0,"bid":46882.26,"bid_depth_usd_1pct":12721312.0,"covered_1pct":true,"pair":"BTC-USD","spread_bp":0.0021,"ts":"2026-12-11T00:03:01Z","venue":"coinbase"}
 {"ask":1448.46,"ask_depth_usd_1pct":4001571.0,"bid":1448.27,"bid_depth_usd_1pct":4951870.0,"covered_1pct":true,"pair":"ETH-USD","spread_bp":1.3118,"ts":"2026-12-11T00:03:01Z","venue":"coinbase"}
+{"ask":45825.7,"ask_depth_usd_1pct":3145890.0,"bid":45825.6,"bid_depth_usd_1pct":2965883.0,"covered_1pct":false,"pair":"BTC-USDT","spread_bp":0.0218,"ts":"2026-12-11T14:55:26Z","venue":"okx"}
+{"ask":1419.27,"ask_depth_usd_1pct":1927567.0,"bid":1419.26,"bid_depth_usd_1pct":2286762.0,"covered_1pct":false,"pair":"ETH-USDT","spread_bp":0.0705,"ts":"2026-12-11T14:55:26Z","venue":"okx"}
+{"ask":45794.3,"ask_depth_usd_1pct":11099191.0,"bid":45787.2,"bid_depth_usd_1pct":11802225.0,"covered_1pct":true,"pair":"BTC-USD","spread_bp":1.5505,"ts":"2026-12-11T14:55:26Z","venue":"kraken"}
+{"ask":1418.68,"ask_depth_usd_1pct":4644977.0,"bid":1418.17,"bid_depth_usd_1pct":5581778.0,"covered_1pct":true,"pair":"ETH-USD","spread_bp":3.5955,"ts":"2026-12-11T14:55:26Z","venue":"kraken"}
+{"ask":45784.79,"ask_depth_usd_1pct":2116381.0,"bid":45784.78,"bid_depth_usd_1pct":12543645.0,"covered_1pct":true,"pair":"BTC-USD","spread_bp":0.0022,"ts":"2026-12-11T14:55:26Z","venue":"coinbase"}
+{"ask":1418.24,"ask_depth_usd_1pct":2828743.0,"bid":1418.23,"bid_depth_usd_1pct":3698377.0,"covered_1pct":true,"pair":"ETH-USD","spread_bp":0.0705,"ts":"2026-12-11T14:55:26Z","venue":"coinbase"}
