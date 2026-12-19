@@ -30,3 +30,11 @@
 {"ok":true,"sec":0.41,"src":"okx_depth","ts":"2026-12-19T18:47:00Z"}
 {"ok":true,"sec":0.27,"src":"kraken_depth","ts":"2026-12-19T18:47:00Z"}
 {"ok":true,"sec":0.17,"src":"coinbase_depth","ts":"2026-12-19T18:47:00Z"}
+{"ok":true,"sec":0.1,"src":"coinbase_spot","ts":"2026-12-19T21:44:15Z"}
+{"ok":true,"sec":0.57,"src":"okx_spot","ts":"2026-12-19T21:44:15Z"}
+{"ok":true,"sec":0.22,"src":"kraken_spot","ts":"2026-12-19T21:44:15Z"}
+{"ok":true,"sec":0.72,"src":"okx_perps","ts":"2026-12-19T21:44:15Z"}
+{"ok":true,"sec":0.36,"src":"hl_perps","ts":"2026-12-19T21:44:15Z"}
+{"ok":true,"sec":0.39,"src":"okx_depth","ts":"2026-12-19T21:44:15Z"}
+{"ok":true,"sec":0.18,"src":"kraken_depth","ts":"2026-12-19T21:44:15Z"}
+{"ok":true,"sec":0.11,"src":"coinbase_depth","ts":"2026-12-19T21:44:15Z"}
